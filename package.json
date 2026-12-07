@@ -1,0 +1,6 @@
+"dependencies": {
+  "cors": "^2.8.5",
+  "express": "^4.18.2",
+  "brat-canvas": "^1.0.30",
+  "@silent-tech-offc/ttdl": "^1.0.0"
+}
